@@ -1,0 +1,16 @@
+# Instaladores e executáveis
+*.exe
+*.zip
+*.rar
+
+# Arquivos de backup do AutoCAD
+*.bak
+
+# Arquivos temporários
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Pasta de instalação do LabVIEW
+LabView - Instalacao/
+instalação/
